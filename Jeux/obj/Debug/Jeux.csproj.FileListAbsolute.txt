@@ -1,0 +1,110 @@
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.csproj.AssemblyReference.cache
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.Properties.Resources.resources
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.csproj.GenerateResource.cache
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.csproj.CoreCompileInputs.cache
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Jeux.exe.config
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Jeux.exe
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Jeux.pdb
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.exe
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.pdb
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\obj\Debug\Jeux.Form1.resources
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice1.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice2.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice3.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice4.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice5.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice6 - Copier.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\image\dice6.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier - Copier.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice1.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice2.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice3.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice4.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice5.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice6 - Copier.jpg
+C:\Users\WAEL\Desktop\PROJET  JEUX C#\Jeux\Jeux\bin\Debug\Dices\dice6.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier - Copier.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice1.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice2.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice3.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice4.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice5.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice6 - Copier.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Dices\dice6.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice1.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice2.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice3.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice4.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice5.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice6 - Copier.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\image\dice6.jpg
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Jeux.exe.config
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Jeux.exe
+C:\Users\WAEL\Desktop\Jeux\Jeux\bin\Debug\Jeux.pdb
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.csproj.AssemblyReference.cache
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.Form1.resources
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.Properties.Resources.resources
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.csproj.GenerateResource.cache
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.csproj.CoreCompileInputs.cache
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.exe
+C:\Users\WAEL\Desktop\Jeux\Jeux\obj\Debug\Jeux.pdb
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier - Copier.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice1.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice2.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice3.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice4.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice5.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice6 - Copier.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Dices\dice6.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice1.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice2.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice3.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice4.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice5.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice6 - Copier.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\image\dice6.jpg
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Jeux.exe.config
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Jeux.exe
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\bin\Debug\Jeux.pdb
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.csproj.AssemblyReference.cache
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.Form1.resources
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.Properties.Resources.resources
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.csproj.GenerateResource.cache
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.csproj.CoreCompileInputs.cache
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.exe
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.pdb
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.interface_1.resources
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.interface_2.resources
+C:\Users\PC Lenovo\Desktop\Jeux\Jeux\obj\Debug\Jeux.Form2.resources
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier - Copier.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice1 - Copier.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice1.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice2.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice3.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice4.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice5.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice6 - Copier.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Dices\dice6.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice1.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice2.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice3.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice4.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice5.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice6 - Copier.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\image\dice6.jpg
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Jeux.exe.config
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Jeux.exe
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\bin\Debug\Jeux.pdb
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.csproj.AssemblyReference.cache
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.Form2.resources
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.Form1.resources
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.interface_1.resources
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.interface_2.resources
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.Properties.Resources.resources
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.csproj.GenerateResource.cache
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.csproj.CoreCompileInputs.cache
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.exe
+C:\Users\PC Lenovo\Desktop\projet c# spidy 2éme lig groupe 4\Jeux\Jeux\obj\Debug\Jeux.pdb
